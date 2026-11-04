@@ -47,27 +47,27 @@ technical_focus:
 
 <div align="center">
 
-**Programming Languages**
+### Programming Languages
 
 <img src="https://skillicons.dev/icons?i=c,python,js,java&theme=dark" alt="Programming Languages" />
 
-**Frontend Development**
+### Frontend Development
 
 <img src="https://skillicons.dev/icons?i=html,css,react,tailwind,vite&theme=dark" alt="Frontend Technologies" />
 
-**Backend Development**
+### Backend Development
 
 <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi&theme=dark" alt="Backend Technologies" />
 
-**Database Technologies**
+### Database Technologies
 
 <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres&theme=dark" alt="Database Technologies" />
 
-**AI & Machine Learning**
+### AI & Machine Learning
 
 <img src="https://skillicons.dev/icons?i=tensorflow,sklearn&theme=dark" alt="AI and Machine Learning" />
 
-**Development Tools**
+### Development Tools
 
 <img src="https://skillicons.dev/icons?i=git,github,vscode,eclipse,postman,vercel&theme=dark" alt="Development Tools" />
 
@@ -128,17 +128,21 @@ Data Structures & Algorithms · Object-Oriented Programming (OOP) · DBMS · Ope
 
 ### GitHub Overview
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=Harshita-Patil74&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics" />
+<img height="180" src="https://github-stats-extended.vercel.app/api?username=Harshita-Patil74&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics" />
 
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Harshita-Patil74&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
+<img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Harshita-Patil74&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
 
 ### Contribution Streak
 
-<img width="75%" src="https://streak-stats.demolab.com?user=Harshita-Patil74&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
+<img width="75%" src="https://streak-stats.demolab.com/?user=Harshita-Patil74&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
 
 ### Contribution Activity
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Harshita-Patil74&theme=tokyo-night&hide_border=true&area=true" alt="GitHub Contribution Activity" />
+<img
+  src="https://ghchart.rshah.org/409ba5/Harshita-Patil74"
+  alt="Harshita's GitHub Contribution Calendar"
+  width="100%"
+/>
 
 </div>
 
