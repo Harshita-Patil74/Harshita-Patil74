@@ -138,7 +138,7 @@ Data Structures & Algorithms · Object-Oriented Programming (OOP) · DBMS · Ope
 
 ### Contribution Activity
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Harshita-Patil74&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="GitHub Contribution Activity" />
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Harshita-Patil74&theme=tokyo-night&hide_border=true&area=true" alt="GitHub Contribution Activity" />
 
 </div>
 
