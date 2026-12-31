@@ -152,4 +152,5 @@ Data Structures & Algorithms · Object-Oriented Programming (OOP) · DBMS · Ope
 
 *Building meaningful software through continuous learning, engineering, and innovation.*
 
+<img src="https://komarev.com/ghpvc/?username=Harshita-Patil74&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
 </div>
